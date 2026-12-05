@@ -6,7 +6,7 @@ from flask import Flask, request, render_template_string
 app = Flask(__name__)
 
 # Update this filename to match your exact .pkl file name
-MODEL_PATH = "model.pkl"
+MODEL_PATH = "ann2.pkl"
 
 with open(MODEL_PATH, "rb") as file:
     model = pickle.load(file)
